@@ -1,0 +1,32 @@
+# Local directory for data, plugins, and modules
+.terraform/
+
+# Test provider configurations
+.terraform.lock.hcl.tmp
+
+# Local execution plan files (can contain sensitive secrets)
+*.tfplan
+
+# Local state files (Use a remote backend like S3, GCS, or Terraform Cloud instead!)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Variable files containing secret keys, passwords, or tokens
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Crash log files
+crash.log
